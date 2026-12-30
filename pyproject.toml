@@ -7,7 +7,7 @@ name = "auxlab"
 version = "0.1.0"
 description = "Harmonic-mixing DJ set planner"
 requires-python = ">=3.10"
-dependencies = ["numpy", "pandas", "scikit-learn", "matplotlib"]
+dependencies = ["numpy", "pandas", "scikit-learn", "matplotlib", "seaborn"]
 
 [project.optional-dependencies]
 dev = ["pytest", "ruff", "ipykernel"]
